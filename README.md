@@ -1,4 +1,4 @@
-# Premium Reference-Led Elementor Skill
+# Premium Reference-Led Elementor Skill — V5.0.0
 
 A professional reference-led WordPress + Elementor skill package. See `SKILL.md` for activation and operating instructions.
 
